@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Self-tests (a console program, as the JmxVsro tests): run with dotnet run. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>QuestScript.Tests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\QuestScript.Core\QuestScript.Core.csproj" />
+  </ItemGroup>
+</Project>

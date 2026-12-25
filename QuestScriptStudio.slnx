@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QuestScript.Core/QuestScript.Core.csproj" />
+    <Project Path="src/QuestScriptStudio/QuestScriptStudio.csproj" />
+    <Project Path="src/SroUi.Wpf/SroUi.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/QuestScript.Tests/QuestScript.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- QuestScriptStudio.exe: reads the game server's quest scripts (Quest.sct and the other .sct
+       bytecode files, or .lua sources) into a form, and writes them back: Lua or bytecode. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>QuestScriptStudio</RootNamespace>
+    <AssemblyName>QuestScriptStudio</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UseWPF drops this implicit using -->
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SroUi.Wpf\SroUi.Wpf.csproj" />
+    <ProjectReference Include="..\QuestScript.Core\QuestScript.Core.csproj" />
+  </ItemGroup>
+</Project>
