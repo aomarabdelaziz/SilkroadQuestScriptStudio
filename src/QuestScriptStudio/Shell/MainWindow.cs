@@ -56,6 +56,7 @@ internal sealed class MainWindow : Window
         _settings = settings;
         SroWpf.Style(this);
         Title = "Quest Script Studio";
+        Icon = System.Windows.Media.Imaging.BitmapFrame.Create(new Uri("pack://application:,,,/QuestScriptStudio;component/Assets/QuestScriptStudio.ico"));
         Width = Math.Max(1100, settings.Width);
         Height = Math.Max(700, settings.Height);
         MinWidth = 980;

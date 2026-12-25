@@ -8,6 +8,7 @@
     <RootNamespace>QuestScriptStudio</RootNamespace>
     <AssemblyName>QuestScriptStudio</AssemblyName>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\QuestScriptStudio.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
@@ -16,6 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Assets\QuestScriptStudio.ico" />
     <ProjectReference Include="..\SroUi.Wpf\SroUi.Wpf.csproj" />
     <ProjectReference Include="..\QuestScript.Core\QuestScript.Core.csproj" />
   </ItemGroup>
