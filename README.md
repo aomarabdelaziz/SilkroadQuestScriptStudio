@@ -3,6 +3,11 @@
 A desktop editor for the Silkroad game server's quest scripts, in the same Silkroad WPF theme as the
 JmxVsro tools. It reads the scripts into a form, and writes them back.
 
+**[Download the latest release](https://github.com/aomarabdelaziz/SilkroadQuestScriptStudio/releases/latest)**
+(one `QuestScriptStudio.exe`; needs the .NET 10 Desktop Runtime).
+
+![Quest Script Studio: the quest form](docs/screenshots/quest-form.png)
+
 - **Reads** `Quest.sct`, `Event.sct`, `QuestList.sct` and the other `Script\VIETNAM\*.sct` files
   (Lua 5.1 bytecode as the server loads it), a `.lua` file, or a folder of `.lua` files.
 - **Shows each quest as a form**: start conditions, NPCs, missions, NPC menu texts, rewards, script
@@ -13,6 +18,34 @@ JmxVsro tools. It reads the scripts into a form, and writes them back.
 - **Writes** the `.sct` back. Quests you did not touch are written byte for byte as they were read;
   edited quests are compiled again. New quests are added to `QuestList.sct` too. A `.bak` of the
   previous file is kept next to it.
+
+## Screenshots
+
+The quest list shows each quest's name from the reference data. Missions are numbered and counted
+by themselves; code names and text keys show their English names under the field.
+
+![Missions: a drop-collection mission with its NPC, quest item and monsters](docs/screenshots/missions.png)
+
+NPC menu texts: which text the NPC says at each step of the quest, with a preview of the text.
+
+![NPC menu texts](docs/screenshots/menu-texts.png)
+
+Rewards: EXP, SP, gold and items.
+
+![Rewards](docs/screenshots/rewards.png)
+
+The same quest as Lua source, decompiled from `Quest.sct` and checked to compile back to the same
+code. Edit it and press Ctrl+Enter.
+
+![Lua source tab](docs/screenshots/lua-source.png)
+
+The bytecode the server runs, as `luac -l` lists it.
+
+![Bytecode tab](docs/screenshots/bytecode.png)
+
+A new quest from a template, with suggestions from the reference data as you type.
+
+![New quest dialog with monster suggestions](docs/screenshots/new-quest.png)
 
 ## Using it
 
